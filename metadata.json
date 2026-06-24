@@ -1,0 +1,6 @@
+{
+  "name": "LearnStream",
+  "description": "An educational video platform that organizes YouTube tutorials into structured learning paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
